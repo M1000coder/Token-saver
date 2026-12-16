@@ -1,0 +1,1 @@
+python3 tools/token_saver.py compress --ratio 0.5 --query "security deadline" "Important security deadline must never fail. The cat sat. The cat sat. Error 1 failed. Error 2 failed."
