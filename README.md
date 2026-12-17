@@ -2,6 +2,12 @@
 
 **One prompt. Any AI. Far fewer tokens — free, local-first context optimizer for Claude, ChatGPT, Gemini, Muse and more. Compression, cache-friendly prompts, model routing, budgets and measured savings. MIT.**
 
+![Token Saver: a large context compressed with cache prefix, model routing and a before/after gauge](assets/hero.svg)
+
+**Problem:** Repeated instructions, bloated history and oversized models burn tokens, quota and time.
+**Result:** Compression, cache-friendly prefixes, difficulty routing and budgets cut what you send — with measured before/after savings.
+**Try it:** `python3 tools/token_saver.py estimate "your long prompt"` — free and local, no account.
+
 Token Saver helps you stop paying — in money, quota or waiting time — for repeated instructions, bloated history, giant logs, irrelevant retrieved chunks and overpowered models on easy tasks. It never circumvents quotas or provider rules: it simply sends less, reuses stable prefixes, routes by difficulty, and proves savings with measurements.
 
 ## 3 clicks
